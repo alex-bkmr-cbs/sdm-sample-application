@@ -1,0 +1,3 @@
+up__ID,ID,createdAt,createdBy,modifiedAt,modifiedBy,url,mimeType,filename,status,note,folderId,repositoryId,linkUrl,type
+15476304-0f0c-4cbe-9069-d3ca9bfb38e0,25981218-46b2-44ce-bcbe-f5495f0a5e6b,2011-09-15T23:00:00.000Z,createdBy.fgv8i@example.net,2006-11-20T23:00:00.000Z,modifiedBy.fgv8i@example.org,url-25981218,mimeType-25981218,filename-25981218,Infected,note-25981218,folderId-25981218,repositoryId-25981218,linkUrl-25981218,type-25981218
+15476304-0f0c-4cbe-9069-d3ca9bfb38e0,25981219-9fae-4612-bc60-aba56456c22d,2020-09-17T23:00:00.000Z,createdBy.fgv8j@example.org,2018-01-19T23:00:00.000Z,modifiedBy.fgv8j@example.org,url-25981219,mimeType-25981219,filename-25981219,Clean,note-25981219,folderId-25981219,repositoryId-25981219,linkUrl-25981219,type-25981219
